@@ -63,6 +63,7 @@ brew "prettier"
 brew "shellcheck"
 brew "yamlfmt"
 brew "yamllint"
+brew "ansible-lint"
 
 # Usibility
 brew "podman"
