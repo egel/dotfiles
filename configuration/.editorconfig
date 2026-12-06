@@ -17,6 +17,11 @@ insert_final_newline = true
 indent_style = tab
 indent_size = 4
 
+# JSON, JSONC, JS/TS + react
+[*.{json,jsonc}, *.{js,ts,jsx,tsx}]
+indent_style = space
+indent_size = 2
+
 # Python
 [*.py]
 indent_style = space

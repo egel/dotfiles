@@ -9,12 +9,14 @@
   "scripts": {
     "format:prettier": "prettier --write .",
     "lint:prettier": "prettier --check .",
+    "lint:json": "node scripts/lint-json.mjs",
     "lint:stylua": "stylua --config-path=./.stylua.toml --check --verify --output-format=Summary .",
     "lint:shell": "shellcheck $(git ls-files '*.sh') && shfmt -d -i 2 -ci $(git ls-files '*.sh')",
     "lint:yaml": "yamllint $(git ls-files '*.yml' '*.yaml')",
     "upgrade-list": "npx npm-check-updates"
   },
   "devDependencies": {
+    "jsonc-parser": "^3.3.1",
     "prettier": "^3.5.3"
   }
 }
