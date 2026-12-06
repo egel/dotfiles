@@ -1,5 +1,6 @@
 # dotfiles
 
+![checking project](https://github.com/egel/dotfiles/actions/workflows/lint.yaml/badge.svg?branch=main)
 ![GitHub Release](https://img.shields.io/github/v/release/egel/dotfiles)
 ![GitHub License](https://img.shields.io/github/license/egel/dotfiles)
 ![GitHub code size in bytes](https://img.shields.io/github/languages/code-size/egel/dotfiles)
