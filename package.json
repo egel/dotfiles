@@ -6,6 +6,7 @@
   "author": "Maciej Sypien <maciejsypien@gmail.com>",
   "license": "MIT",
   "private": true,
+  "packageManager": "pnpm@12.21.0",
   "scripts": {
     "format:prettier": "prettier --write .",
     "lint:prettier": "prettier --check .",
