@@ -1,8 +1,12 @@
+// ~/.config/opencode/opencode.json
 {
   "$schema": "https://opencode.ai/config.json",
   "autoupdate": true,
   "providers": {},
   "small_model": "gemma4:e2b",
+  "plugins": [
+    "github:egel/opencode-plugin-prompt-templates",
+  ],
   "mcp": {
     // src: https://github.com/ChromeDevTools/chrome-devtools-mcp
     "chrome-devtools": {
@@ -16,11 +20,26 @@
         "--headless",
       ],
     },
-    // https://github.com/microsoft/playwright-mcp
+    // src: https://github.com/microsoft/playwright-mcp
     "playwright": {
       "enabled": true,
       "type": "local",
-      "command": ["npx", "-y", "@playwright/mcp@latest"],
+      "command": [
+        "npx",
+        "-y",
+        "@playwright/mcp@latest"
+      ],
+    },
+    "firecrawl": {
+      "type": "local",
+      "command": [
+        "npx",
+        "-y",
+        "firecrawl-mcp"
+      ],
+      "environment": {
+        "FIRECRAWL_API_URL": "http://localhost:<PORT>", // update port to your needs
+      },
     },
   },
 }
