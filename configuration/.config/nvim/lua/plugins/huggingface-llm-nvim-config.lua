@@ -15,5 +15,7 @@ return {
         top_p = 0.95,
       },
     },
+    debounce_ms = 250,
+    context_window = 1024, -- max number of tokens for the context window
   },
 }
