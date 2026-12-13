@@ -4,4 +4,10 @@
 
 **/lazy-lock.json
 **/package-lock.json
+<<<<<<< Updated upstream
 **/pnpm-lock.yaml
+=======
+
+# ignore all jsonc - linted by jsonlint
+**/*.jsonc
+>>>>>>> Stashed changes
