@@ -132,5 +132,6 @@ brew "progress" # show progress of cp, mv, dd
 brew "difftastic" # show structural diff
 brew "usql" # universal cli interface for SQL
 brew "jesseduffield/lazydocker/lazydocker" # TUI for managing docker cotainers
+brew "dos2unix" # convert windows files to unix
 
 # vi: ft=ruby
