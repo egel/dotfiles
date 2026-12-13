@@ -135,6 +135,14 @@ local plugins = {
 
   -- Custom
   --{ import = "custom/mdx-config" },
+
+  -- MDX
+  {
+    "egel/nvim-treesitter-mdx",
+    config = function()
+      require("mdx").setup()
+    end,
+  },
 }
 
 local options = {
